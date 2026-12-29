@@ -12,6 +12,9 @@ function App() {
             <Button1 />
             <SkillTable/>
             <UnOrderedList />
+            <UnOrderedList />
+            <UnOrderedList />
+            <UnOrderedList />
         </div>
     );
 }
